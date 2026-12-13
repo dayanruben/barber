@@ -17,10 +17,10 @@ jobs:
       - name: Checkout the repo
         uses: actions/checkout@v2.8.0
 
-      - name: Set up Python 3.8
+      - name: Set up Python 3.12
         uses: actions/setup-python@v3.1.0
         with:
-          python-version: 3.8
+          python-version: '3.12'
 
       - name: Prep mkdocs
         run: .github/workflows/prepare_mkdocs.sh
